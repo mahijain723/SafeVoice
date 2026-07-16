@@ -1,16 +1,50 @@
 # 🌐 SafeVoice – AI-Powered Anonymous Support Platform
 
+
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify)
+![License](https://img.shields.io/badge/License-MIT-green)
+![GSSoC'26](https://img.shields.io/badge/GSSoC-2026-orange)
+
+
 > A secure, AI-assisted platform where users can anonymously express experiences, access NGO support resources, translate content into regional languages, and safely communicate without exposing identity.
 
 ---
 
-# 🚀 Live Demo
+## 🚀 Live Demo
+
+
+## 📚 Table of Contents
+
+- [Live Demo](#-live-demo)
+- [About The Platform](#-about-the-platform)
+- [Features](#-features)
+- [High-Level Architecture](#-high-level-architecture)
+- [Complete Platform Workflow](#-complete-platform-workflow)
+- [Backend-to-Frontend Detailed Architecture](#-backend-to-frontend-detailed-architecture)
+- [Security & Privacy Architecture](#-security--privacy-architecture)
+- [API Architecture](#-api-architecture)
+- [Project Structure](#-project-structure)
+- [Tech Stack](#️-tech-stack)
+- [Scalability Design](#-scalability-design)
+- [Frontend Routing Structure](#-frontend-routing-structure)
+- [Installation & Setup](#️-installation--setup)
+- [Usage Guide](#️-usage-guide)
+- [Contributing](#-contributing)
+- [GSSoC'26 Participation](#-gssoc26-participation)
+- [Contact](#-contact)
+- [License](#-license)
+
+---
+
 
 🔗 [SafeVoice on Netlify](https://safevoiceforwomen.netlify.app/)
 
 ---
 
-# 📌 About The Platform
+## 📌 About The Platform
 
 SafeVoice is a privacy-focused web platform designed to provide a safe digital environment for individuals to anonymously express experiences related to harassment, abuse, discrimination, emotional distress, or social issues.
 
@@ -33,7 +67,7 @@ The architecture prioritizes:
 
 ---
 
-# ✨ Features
+## ✨ Features
 
 | Feature | Description |
 |---|---|
@@ -48,7 +82,7 @@ The architecture prioritizes:
 
 ---
 
-# 🏗️ High-Level Architecture
+## 🏗️ High-Level Architecture
 
 ```mermaid
 flowchart LR
@@ -73,7 +107,7 @@ F --> L[✏️ Grammar Corrected Output]
 
 ---
 
-# 🔄 Complete Platform Workflow
+## 🔄 Complete Platform Workflow
 
 ## 1️⃣ Authentication Lifecycle
 
@@ -196,7 +230,7 @@ D --> E[📞 Contact Information]
 
 ---
 
-# 🧠 Backend-to-Frontend Detailed Architecture
+## 🧠 Backend-to-Frontend Detailed Architecture
 
 ```mermaid
 flowchart TB
@@ -238,7 +272,7 @@ I --> C
 
 ---
 
-# 🔐 Security & Privacy Architecture
+## 🔐 Security & Privacy Architecture
 
 ## Privacy Principles
 
@@ -265,7 +299,7 @@ E --> F[📦 Database Access]
 
 ---
 
-# ⚡ API Architecture
+## ⚡ API Architecture
 
 | Endpoint | Purpose |
 |---|---|
@@ -275,7 +309,7 @@ E --> F[📦 Database Access]
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```bash
 SafeVoice/
@@ -309,7 +343,7 @@ SafeVoice/
 
 ---
 
-# ⚙️ Tech Stack
+## ⚙️ Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -323,7 +357,7 @@ SafeVoice/
 
 ---
 
-# 📈 Scalability Design
+## 📈 Scalability Design
 
 SafeVoice uses a modular serverless architecture.
 
@@ -337,7 +371,7 @@ SafeVoice uses a modular serverless architecture.
 
 ---
 
-# 🧩 Frontend Routing Structure
+## 🧩 Frontend Routing Structure
 
 ```mermaid
 flowchart TD
@@ -353,7 +387,21 @@ A --> H[⚙️ Admin Dashboard]
 
 ---
 
-# 🛠️ Installation & Setup
+## 🛠️ Installation & Setup
+
+
+## 📋 Prerequisites
+
+Before installing, make sure you have:
+
+- Node.js (v18 or later)
+- npm
+- Git
+- Firebase CLI
+- Netlify CLI
+
+---
+
 
 ## 1️⃣ Clone Repository
 
@@ -378,11 +426,12 @@ npm install -g netlify-cli
 
 Create a `.env` file in the root directory.
 
-Add:
-
-- Firebase configuration keys
-- Gemini AI API keys
-- Storage configuration values
+| Variable | Description |
+|---|---|
+| VITE_FIREBASE_API_KEY | Firebase API Key |
+| VITE_FIREBASE_PROJECT_ID | Firebase Project ID |
+| GEMINI_API_KEY | Google Gemini API Key |
+| STORAGE_BUCKET | Storage Bucket |
 
 ---
 
@@ -394,7 +443,7 @@ netlify dev
 
 ---
 
-# ▶️ Usage Guide
+## ▶️ Usage Guide
 
 1. Open the platform in browser
 2. Sign up securely using Firebase Auth
@@ -406,7 +455,7 @@ netlify dev
 
 ---
 
-# 🤝 Contributing
+## 🤝 Contributing
 
 Contributions are welcome from developers of all experience levels.
 
@@ -427,7 +476,7 @@ F --> G[Create Pull Request]
 
 ---
 
-# 🌟 GSSoC'26 Participation
+## 🌟 GSSoC'26 Participation
 
 SafeVoice is officially part of GirlScript Summer of Code 2026.
 
@@ -442,7 +491,7 @@ Contributors can:
 
 ---
 
-# 📧 Contact
+## 📧 Contact
 
 ## Maintainers
 
@@ -462,13 +511,42 @@ Contributors can:
 
 ---
 
-# 📄 License
+
+---
+
+## ❓ FAQ
+
+### Is SafeVoice anonymous?
+Yes. Published stories are designed to protect user identity.
+
+### Can users upload media?
+Yes. Images and audio uploads are supported.
+
+### Which AI model is used?
+Google Gemini AI powers grammar enhancement and translation.
+
+---
+
+## ❤️ Acknowledgements
+
+Built with:
+- React
+- TypeScript
+- Tailwind CSS
+- Firebase
+- Google Gemini AI
+- Netlify
+
+Special thanks to all contributors and the GSSoC'26 community.
+
+
+## 📄 License
 
 Licensed under the MIT License.
 
 ---
 
-# ⭐ Support The Project
+## ⭐ Support The Project
 
 If you found this project useful:
 
@@ -479,6 +557,6 @@ If you found this project useful:
 
 ---
 
-# 💙 SafeVoice Mission
+## 💙 SafeVoice Mission
 
 > “Creating a secure space where voices can be heard safely, anonymously, and without fear.”
